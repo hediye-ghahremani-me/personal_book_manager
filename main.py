@@ -30,5 +30,5 @@ for i in range(count):
 
 print("Your added books:")
 show_books(books)
-print("Total book : ", len(books))
+print("Total books : ", len(books))
 save_books(books)
